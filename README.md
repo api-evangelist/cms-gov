@@ -119,17 +119,17 @@ Everything profiled for CMS — Centers for Medicare & Medicaid Services is publ
 - [CMS — Centers for Medicare & Medicaid Services Maintenance Mode API](https://apis.io/apis/cms-gov/cms-gov-maintenance-mode-api-api/) — The maintenance-mode-api API from CMS — Centers for Medicare & Medicaid Services — 1 operation(s) for maintenance-mode-api.
 - [CMS — Centers for Medicare & Medicaid Services Provider & Drug Coverage API](https://apis.io/apis/cms-gov/cms-gov-provider-drug-coverage-api/) — Lookup information on providers, drugs, and what is covered under what plans.
 - [CMS — Centers for Medicare & Medicaid Services Status API](https://apis.io/apis/cms-gov/cms-gov-status-api/) — API to determine the status of the job, the files to download once the job is complete and an endpoint to cancel a job
-- [CMS — Centers for Medicare & Medicaid Services Auth API](https://apis.io/apis/cms-gov/cms-gov-auth-api/) — The Auth API from CMS — Centers for Medicare & Medicaid Services, for auth.
-- [CMS — Centers for Medicare & Medicaid Services Bulk Export API](https://apis.io/apis/cms-gov/cms-gov-bulk-export-api/) — The Bulk Export API from CMS — Centers for Medicare & Medicaid Services, for bulk export.
-- [CMS — Centers for Medicare & Medicaid Services Catalog API](https://apis.io/apis/cms-gov/cms-gov-catalog-api/) — The Catalog API from CMS — Centers for Medicare & Medicaid Services, for catalog.
-- [CMS — Centers for Medicare & Medicaid Services Coverage API](https://apis.io/apis/cms-gov/cms-gov-coverage-api/) — The Coverage API from CMS — Centers for Medicare & Medicaid Services, for coverage.
-- [CMS — Centers for Medicare & Medicaid Services Data API](https://apis.io/apis/cms-gov/cms-gov-data-api/) — The Data API from CMS — Centers for Medicare & Medicaid Services, for data.
-- [CMS — Centers for Medicare & Medicaid Services Explanation Of Benefit API](https://apis.io/apis/cms-gov/cms-gov-explanationofbenefit-api/) — The ExplanationOfBenefit API from CMS — Centers for Medicare & Medicaid Services, for explanationofbenefit.
+- [CMS — Centers for Medicare & Medicaid Services Auth API](https://apis.io/apis/cms-gov/cms-gov-auth-api/) — The Auth API from CMS — Centers for Medicare & Medicaid Services — 5 operation(s) for auth.
+- [CMS — Centers for Medicare & Medicaid Services Bulk Export API](https://apis.io/apis/cms-gov/cms-gov-bulk-export-api/) — The Bulk Export API from CMS — Centers for Medicare & Medicaid Services — 10 operation(s) for bulk export.
+- [CMS — Centers for Medicare & Medicaid Services Catalog API](https://apis.io/apis/cms-gov/cms-gov-catalog-api/) — The Catalog API from CMS — Centers for Medicare & Medicaid Services — 4 operation(s) for catalog.
+- [CMS — Centers for Medicare & Medicaid Services Coverage API](https://apis.io/apis/cms-gov/cms-gov-coverage-api/) — The Coverage API from CMS — Centers for Medicare & Medicaid Services — 2 operation(s) for coverage.
+- [CMS — Centers for Medicare & Medicaid Services Data API](https://apis.io/apis/cms-gov/cms-gov-data-api/) — The Data API from CMS — Centers for Medicare & Medicaid Services — 5 operation(s) for data.
+- [CMS — Centers for Medicare & Medicaid Services Explanation Of Benefit API](https://apis.io/apis/cms-gov/cms-gov-explanationofbenefit-api/) — The ExplanationOfBenefit API from CMS — Centers for Medicare & Medicaid Services — 2 operation(s) for explanationofbenefit.
 - [CMS — Centers for Medicare & Medicaid Services Geography API](https://apis.io/apis/cms-gov/cms-gov-geography-api/) — Geographic data, including information on states, counties, and zipcodes.
-- [CMS — Centers for Medicare & Medicaid Services Group API](https://apis.io/apis/cms-gov/cms-gov-group-api/) — The Group API from CMS — Centers for Medicare & Medicaid Services, for group.
-- [CMS — Centers for Medicare & Medicaid Services Metadata API](https://apis.io/apis/cms-gov/cms-gov-metadata-api/) — The Metadata API from CMS — Centers for Medicare & Medicaid Services, for metadata.
-- [CMS — Centers for Medicare & Medicaid Services Patient API](https://apis.io/apis/cms-gov/cms-gov-patient-api/) — The Patient API from CMS — Centers for Medicare & Medicaid Services, for patient.
-- [CMS — Centers for Medicare & Medicaid Services Plans API](https://apis.io/apis/cms-gov/cms-gov-plans-api/) — The Plans API from CMS — Centers for Medicare & Medicaid Services, for plans.
+- [CMS — Centers for Medicare & Medicaid Services Group API](https://apis.io/apis/cms-gov/cms-gov-group-api/) — The Group API from CMS — Centers for Medicare & Medicaid Services — 4 operation(s) for group.
+- [CMS — Centers for Medicare & Medicaid Services Metadata API](https://apis.io/apis/cms-gov/cms-gov-metadata-api/) — The Metadata API from CMS — Centers for Medicare & Medicaid Services — 5 operation(s) for metadata.
+- [CMS — Centers for Medicare & Medicaid Services Patient API](https://apis.io/apis/cms-gov/cms-gov-patient-api/) — The Patient API from CMS — Centers for Medicare & Medicaid Services — 4 operation(s) for patient.
+- [CMS — Centers for Medicare & Medicaid Services Plans API](https://apis.io/apis/cms-gov/cms-gov-plans-api/) — The Plans API from CMS — Centers for Medicare & Medicaid Services — 3 operation(s) for plans.
 
 ### Published properties
 
@@ -141,17 +141,21 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [CMS — Centers for Medicare & Medicaid Services Agentic Access](https://apis.io/agentic-access/cms-gov/cms-gov-agentic-access/)
 
-#### JSON Schema (31)
+#### JSON Schema (41)
 
 The data models the API reads and writes.
 
 - [AttributionFilesParam](https://apis.io/schemas/cms-gov/cms-gov-attribution-files-param/)
 - [BulkResponseBody](https://apis.io/schemas/cms-gov/cms-gov-bulk-response-body/)
 - [BundleResponse](https://apis.io/schemas/cms-gov/cms-gov-bundle-response/)
+- [CapabilityStatement](https://apis.io/schemas/cms-gov/cms-gov-capability-statement/)
 - [Code](https://apis.io/schemas/cms-gov/cms-gov-code/)
 - [Cost](https://apis.io/schemas/cms-gov/cms-gov-cost/)
+- [County](https://apis.io/schemas/cms-gov/cms-gov-county/)
 - [Coverage](https://apis.io/schemas/cms-gov/cms-gov-coverage/)
+- [CSRRequestEnum](https://apis.io/schemas/cms-gov/cms-gov-csrrequest-enum/)
 - [DataVersion](https://apis.io/schemas/cms-gov/cms-gov-data-version/)
+- [Dataset](https://apis.io/schemas/cms-gov/cms-gov-dataset/)
 - [Drug](https://apis.io/schemas/cms-gov/cms-gov-drug/)
 - [DrugCoverage](https://apis.io/schemas/cms-gov/cms-gov-drug-coverage/)
 - [Eligibility](https://apis.io/schemas/cms-gov/cms-gov-eligibility/)
@@ -165,12 +169,8 @@ The data models the API reads and writes.
 - [LowestCostPlanHousehold](https://apis.io/schemas/cms-gov/cms-gov-lowest-cost-plan-household/)
 - [LowestCostPlanResponse](https://apis.io/schemas/cms-gov/cms-gov-lowest-cost-plan-response/)
 - [MaintenanceModeResponse](https://apis.io/schemas/cms-gov/cms-gov-maintenance-mode-response/)
-- [MarketYears](https://apis.io/schemas/cms-gov/cms-gov-market-years/)
-- [NearbyProvider](https://apis.io/schemas/cms-gov/cms-gov-nearby-provider/)
-- [Patient](https://apis.io/schemas/cms-gov/cms-gov-patient/)
-- [PdpClientDTO](https://apis.io/schemas/cms-gov/cms-gov-pdp-client-dto/)
-- [Place](https://apis.io/schemas/cms-gov/cms-gov-place/)
-- …and 6 more published on APIs.io
+- [MarketEnum](https://apis.io/schemas/cms-gov/cms-gov-market-enum/)
+- …and 16 more published on APIs.io
 
 #### JSON-LD (1)
 
